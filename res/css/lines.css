@@ -22,11 +22,12 @@
     display: flex;
     transition: .2s;
     border-radius: 4px;
-    border: 1px solid var(--hover-line);
+    /* sir, 2026-11-12: SAME BORDER AND HOVER AS EVERY OTHER .dropdown (WAS --hover-line / --muted-blue-text) */
+    border: 1px solid var(--muted-track);
 }
 
 .dropdownLineStart:hover {
-    border: 1px solid var(--muted-blue-text);
+    border: 1px solid var(--sharp-track);
 }
 
 .dropdownLineEnd {
@@ -39,11 +40,12 @@
     display: flex;
     transition: .2s;
     border-radius: 4px;
-    border: 1px solid var(--hover-line);
+    /* sir, 2026-11-12: SAME BORDER AND HOVER AS EVERY OTHER .dropdown (WAS --hover-line / --muted-blue-text) */
+    border: 1px solid var(--muted-track);
 }
 
 .dropdownLineEnd:hover {
-    border: 1px solid var(--muted-blue-text);
+    border: 1px solid var(--sharp-track);
 }
 
 .chosenLineStart {
@@ -96,6 +98,8 @@
     scroll-behavior: smooth;
     position: relative;
     overflow-y: auto;
+    /* sir, 2026-11-12: THE LIST KEEPS THE WHEEL AT ITS END, SO THE MENU BEHIND IT DOES NOT START SCROLLING */
+    overscroll-behavior: contain;
     overflow-x: hidden;
 
     scrollbar-color: var(--scroll-thumb) transparent;
@@ -139,6 +143,8 @@
     scroll-behavior: smooth;
     position: relative;
     overflow-y: auto;
+    /* sir, 2026-11-12: THE LIST KEEPS THE WHEEL AT ITS END, SO THE MENU BEHIND IT DOES NOT START SCROLLING */
+    overscroll-behavior: contain;
     overflow-x: hidden;
 
     scrollbar-color: var(--scroll-thumb) transparent;

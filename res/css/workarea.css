@@ -294,6 +294,8 @@
     height: auto;
     max-height: 160px;
     overflow-y: auto;
+    /* sir, 2026-11-12: THE LIST KEEPS THE WHEEL AT ITS END, SO THE MENU BEHIND IT DOES NOT START SCROLLING */
+    overscroll-behavior: contain;
     overflow-x: hidden;
     border-radius: 5px;
     position: relative;

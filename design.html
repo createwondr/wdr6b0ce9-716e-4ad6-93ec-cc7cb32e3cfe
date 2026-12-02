@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="res/css/colorPicker.css">
     <link rel="stylesheet" href="res/css/colorManager.css">
     <link rel="stylesheet" href="res/css/settings.css">
+    <link rel="stylesheet" href="res/css/wizard.css">
     <link rel="stylesheet" href="res/css/moveable.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,7 +73,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap" rel="stylesheet" crossorigin>
 
     <script defer src="res/js/lib/supabase.js"></script>
-    <script defer src="res/js/sec/router.js"></script>
+    <script src="res/js/sec/router.js"></script>
     <script defer src="res/js/sec/auth2.0.js"></script>
     <script defer src="res/js/sec/connect.js"></script>
     
@@ -263,9 +264,6 @@
                                                                     
                             </div>
                         </div>
-                        <!--
-                        <div class="breakline"></div>
-                        -->
 
                         <div class="configScroll configScrollTemplates" data-content="contentPreview">
                             <div class="contentPreview"></div>
@@ -793,7 +791,8 @@
                         </div>
                        
                     </div>              
-                    <div id="subFooter" class="subMenu"></div>
+                    <div id="subFooter" class="subMenu">
+                    </div>
                 </div>
                 <div id="rightPanel">
                     <div id="bodyProperties">
@@ -810,6 +809,38 @@
                                     <div class="tabSliderBox1">
                                         <div class = "tabBasicBox">
                             
+                                            <div class="pnlDrop">
+
+                                                <div class="dropdown" data-default="Custom" >
+
+                                                    <div class="pnlFormat"><h2>Custom</h2></div>
+
+                                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M1 1L5 5L9 1" stroke="#647499" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                    </svg>
+
+                                                </div>
+
+                                                <div class="dropOptionVerti dropOptionFormat" style="position: absolute;">
+                                                    <div class="optFormat" data-value="Custom"><h2>Custom</h2></div>
+                                                    <div class="breaklineVerti"></div>
+                                                    <div class="optFormat" data-value="1080 x 1080"><div><img src="/res/icons/ico_instagram.svg" alt="instagram"></div><h2>Square</h2><h2>1080 × 1080</h2></div>
+                                                    <div class="optFormat" data-value="1080 x 1350"><div><img src="/res/icons/ico_instagram.svg" alt="instagram"></div><h2>Portrait</h2><h2>1080 × 1350</h2></div>
+                                                    <div class="optFormat" data-value="1080 x 1920"><div><img src="/res/icons/ico_instagram.svg" alt="instagram"></div><h2>Story</h2><h2>1080 × 1920</h2></div>
+                                                    <div class="breaklineVerti"></div>
+                                                    <div class="optFormat" data-value="940 x 788"><div><img src="/res/icons/ico_facebook.svg" alt="facebook"></div><h2>Post</h2><h2>940 × 788</h2></div>
+                                                    <div class="optFormat" data-value="820 x 360"><div><img src="/res/icons/ico_facebook.svg" alt="facebook"></div><h2>Cover</h2><h2>820 × 360</h2></div>
+                                                    <div class="breaklineVerti"></div>
+                                                    <div class="optFormat" data-value="1024 x 512"><div><img src="/res/icons/ico_twitter_x.svg" alt="x"></div><h2>Post</h2><h2>1024 × 512</h2></div>
+                                                    <div class="optFormat" data-value="1500 x 500"><div><img src="/res/icons/ico_twitter_x.svg" alt="x"></div><h2>Header</h2><h2>1500 × 500</h2></div>
+                                                    <div class="breaklineVerti"></div>
+                                                    <div class="optFormat" data-value="1280 x 720"><div><img src="/res/icons/ico_youtube.svg" alt="youtube"></div><h2>Thumbnail</h2><h2>1280 × 720</h2></div>
+                                                    <div class="breaklineVerti"></div>
+                                                    <div class="optFormat" data-value="1584 x 396"><div><img src="/res/icons/ico_linkedin.svg" alt="linkedin"></div><h2>Post</h2><h2>1584 × 396</h2></div>
+                                                    <div class="optFormat" data-value="735 x 1102"><div><img src="/res/icons/ico_pinterest.svg" alt="pinterest"></div><h2>Pin</h2><h2>735 × 1102</h2></div>
+                                                </div>
+                                            </div>
+
                                             <div class="pnlDrop">
                                                     
                                                 <div class="dropdown" data-default="Resize to Center" >

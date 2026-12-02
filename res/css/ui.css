@@ -315,6 +315,8 @@ div.dropdown h2{
     scroll-padding-top: 6px;
     position: relative;
     overflow-y: auto;
+    /* sir, 2026-11-12: THE LIST KEEPS THE WHEEL AT ITS END, SO THE MENU BEHIND IT DOES NOT START SCROLLING */
+    overscroll-behavior: contain;
     overflow-x: hidden;
     scrollbar-width: thin;
     scrollbar-color: var(--scroll-thumb) transparent;
@@ -324,8 +326,12 @@ div.dropdown h2{
     scroll-snap-align: start;
 }
 
+/* sir, 2026-11-13: .dropOptionFormat IS 200px (4 ROWS + 2 BREAKLINES + 14px), NOT 187px. ITS LAST FOUR OPTIONS (X HEADER,
+   YOUTUBE, LINKEDIN, PINTEREST) HAVE TWO BREAKLINES BETWEEN THEM, SO AT 187px THE END OF THE SCROLL LEFT X HEADER CUT
+   7px AT THE TOP. AT 200px THE LAST SCROLL POSITION IS EXACTLY THE START OF AN OPTION */
 .dropOptionBlend,
-.dropOptionPreset {
+.dropOptionPreset,
+.dropOptionFormat {
     max-height: 200px;
 }
 
@@ -386,6 +392,96 @@ div.dropdown h2{
     -ms-user-select: none; 
     user-select: none; 
     background-color: transparent;
+}
+
+/* sir, 2026-11-13: RESOLUTION PRESETS, THE FIRST DROPDOWN OF CANVAS PROPERTIES. AN OPTION IS [PLATFORM ICON] 0.5rem [NAME]
+   ... [SIZE ON THE RIGHT], 2rem IN FROM BOTH SIDES (sir's PADDING), SO THE USER SEES WHAT THE PRESET IS BEFORE PICKING IT.
+   THE PICKED VALUE (.pnlFormat BELOW) IS THE ICON AND THE NAME ONLY, CENTERED. THE TEXT IS
+   h2 (NO span) WITH THE SAME LOOK AS THE OTHER OPTIONS. Custom HAS NO ICON AND IS CENTERED LIKE THEM */
+.optFormat {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    color: var(--sharp);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    box-sizing: border-box;
+    -webkit-user-select: none; 
+    -moz-user-select: none;
+    -ms-user-select: none; 
+    user-select: none; 
+    background-color: transparent;
+}
+
+.optFormat > div,
+.pnlFormat > div {
+    width: 18px;
+    height: 18px;
+    display: flex;
+    flex-shrink: 0;
+}
+
+.optFormat img,
+.pnlFormat img {
+    width: 100%;
+    height: 100%;
+}
+
+.optFormat h2 {
+    color: var(--sharp);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+.optFormat > div + h2 {
+    margin-left: 0.5rem;
+}
+
+/* THE SIZE, ON THE RIGHT */
+.optFormat > h2 + h2 {
+    margin-left: auto;
+    color: var(--muted);
+    margin-right: 0px;
+}
+
+/* Custom HAS NO ICON AND NO SIZE. NO PADDING, SO IT IS CENTERED ON THE FULL WIDTH LIKE .optResize */
+.optFormat[data-value="Custom"] {
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.optFormat > h2:only-child {
+    margin: auto;
+}
+
+/* sir, 2026-11-13: THE VALUE IN THE DROPDOWN IS [ICON] 0.5rem [NAME], CENTERED LIKE EVERY OTHER DROPDOWN VALUE. NO SIZE:
+   Width AND Height BELOW ALREADY SHOW IT (showFormat IN tabCanvas.js LEAVES THE OPTION'S SIZE h2 OUT).
+   div.dropdown h2 ABOVE CENTERS EVERY DROPDOWN h2 WITH margin: auto, SO THESE NEED THE dropdown CLASS TOO */
+.pnlFormat {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+div.dropdown .pnlFormat h2 {
+    margin: auto 0px;
+}
+
+div.dropdown .pnlFormat > div + h2 {
+    margin-left: 0.5rem;
+}
+
+div.dropdown .pnlFormat > h2:only-child {
+    margin: auto;
 }
 
 .txtBackgroundColor {
@@ -1184,7 +1280,9 @@ div.dropdown h2{
 
 }
 
-.tool:nth-child(9) {
+/* sir, 2026-11-12: WAS .tool:nth-child(9). #toolWizard MADE #toolWondr THE 10th TOOL, SO THE LOGO IS
+   PINNED TO THE BOTTOM BY ITS ID NOW AND ADDING A TOOL CAN NEVER MOVE IT AGAIN */
+#toolWondr {
     margin: auto;
     margin-left: 0px;
     margin-bottom: 0px;
@@ -1366,6 +1464,9 @@ div.dropdown h2{
     gap: 10px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    /* sir, 2026-11-25: .wrapThumbScroller IS A FLEX ROW AND STRETCHES THIS GRID TO THE PANEL HEIGHT. WITHOUT start THE ROWS
+       SPREAD OVER IT (2 ROWS OF RESULTS HAD A 324px GAP) AND THE LAZY LOADER BLANKED THE LOW TILE AS OFF-SCREEN */
+    align-content: start;
     height: auto;
     visibility: visible;
     /*
@@ -1541,6 +1642,8 @@ div.dropdown h2{
     scroll-snap-type: y mandatory;
     scroll-padding-top: .4em;
     overflow-y: auto;
+    /* sir, 2026-11-12: THE LIST KEEPS THE WHEEL AT ITS END, SO THE MENU BEHIND IT DOES NOT START SCROLLING */
+    overscroll-behavior: contain;
     overflow-x: hidden;
     position: absolute;
     top: 56px;
@@ -1589,6 +1692,15 @@ div.dropdown h2{
     padding-right: 1em;
     overflow: hidden;
     box-sizing: border-box;
+}
+
+.optSearchText {
+    min-width: 0;
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    pointer-events: none;
 }
 
 .optSearchFont {
@@ -1660,7 +1772,7 @@ div.dropdown h2{
     color: var(--sharp);
     font-weight: 400;
     font-size: 10px;
-    letter-spacing: 0.5px;
+    letter-spacing: 1px;
     margin-top: auto;
     margin-bottom: auto;
     text-transform: lowercase;

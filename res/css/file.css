@@ -199,6 +199,8 @@ div.titleExport h2 {
     scroll-behavior: smooth;
     position: relative;
     overflow-y: auto;
+    /* sir, 2026-11-12: THE LIST KEEPS THE WHEEL AT ITS END, SO THE MENU BEHIND IT DOES NOT START SCROLLING */
+    overscroll-behavior: contain;
     overflow-x: hidden;
     scrollbar-width: thin;
     scrollbar-color: var(--scroll-thumb) transparent;

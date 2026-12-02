@@ -612,14 +612,14 @@
     width: 32px;
     height: 32px;
     border-radius: 6px;
-    background-color: transparent;
+    background: transparent;
     display: flex;
     padding-bottom: 2px;
+    cursor: pointer;
 }
 
 .clickEmoji:hover {
     background-color: var(--accent);
-    background-color: var(--dark2);
 }
 
 .clickEmoji h2 {
@@ -691,11 +691,11 @@
     background-color: transparent;
     display: flex;
     padding-bottom: 2px;
+    cursor: pointer;
 }
 
 .clickSymbol:hover {
     background-color: var(--accent);
-    background-color: var(--dark2);
 }
 
 .clickSymbol h2 {
