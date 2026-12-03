@@ -299,14 +299,10 @@ a {
     color: var(--sharp);
     font-weight: 500;
     text-decoration: underline;
-    text-decoration-color: var(--muted-track);
+    text-decoration-style: solid;
+    text-decoration-color: var(--sharp);
     text-underline-offset: 3px;
     cursor: pointer;
-    transition: text-decoration-color 0.2s;
-}
-
-.docBody a:hover {
-    text-decoration-color: currentColor;
 }
 
 .docBody code {
