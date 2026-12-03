@@ -64,3 +64,32 @@
 }
 
 
+
+/* Uploaded font tiles */
+.pnlBoxThumb[data-type="font"] {
+    flex-direction: column;
+    align-items: center;
+    padding: .5rem;
+}
+
+.pnlBoxThumb[data-type="font"] > svg {
+    width: calc(20% + .5rem);
+    height: calc(20% + .5rem);
+    object-fit: contain;
+    flex-shrink: 0;
+    margin: auto;
+
+}
+
+.fontUploadCaption {
+    width: 100%;
+    min-width: 0;
+    margin-top: .5rem;
+    font-size: 12px;
+    line-height: 1rem;
+    text-align: center;
+    color: var(--muted-blue-text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
