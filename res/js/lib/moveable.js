@@ -89,7 +89,7 @@ function moveableSetMode(mode) {
 
     clearGestureCursor();
     createMoveable();
-    llOIIlOl();
+    llOIIlIO();
 
     moveable.snappable = (lIlIOOOI == "true");
     moveable.snapThreshold = lIlIOOOl;
@@ -109,7 +109,7 @@ function rebuildMoveable() {
 
     createMoveable();
 
-    llOIIlOl();
+    llOIIlIO();
 
     moveable.snappable = (lIlIOOOI == "true");
     moveable.snapThreshold = lIlIOOOl;
