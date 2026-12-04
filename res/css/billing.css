@@ -203,6 +203,23 @@ main {
     color: rgba(255, 255, 255, 0.7);
 }
 
+#boxSignedIn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+    padding-right: 1em;
+    overflow: hidden;
+    border: 1px solid var(--muted-line);
+    border-radius: 0.5em;
+    background: var(--dark2);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    box-sizing: border-box;
+    height: 40px;
+}
+
+#boxSignedIn[hidden],
 #btnSignUp[hidden] {
     display: none;
 }
@@ -233,9 +250,33 @@ main {
     margin: auto;
 }
 
+#boxSignedIn > span {
+    min-width: 0px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#icoGoogle {
+    display: flex;
+    flex: none;
+    align-self: stretch;
+    aspect-ratio: 1;
+}
+
+#icoGoogle svg {
+    margin: auto;
+}
+
+#lblEmail {
+    margin: auto;
+    color: #d5d6d9;
+    font-weight: 500;
+}
+
 #btnSignOut {
-    display: block;
-    margin-left: auto;
+    flex: none;
+    white-space: nowrap;
     border: none;
     background: none;
     color: var(--muted-blue-text);
@@ -244,10 +285,6 @@ main {
     font-weight: 500;
     letter-spacing: 0.5px;
     transition: .2s;
-}
-
-#btnSignOut[hidden] {
-    display: none;
 }
 
 #btnSignOut:hover {

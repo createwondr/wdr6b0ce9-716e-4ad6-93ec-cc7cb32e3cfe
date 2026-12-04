@@ -448,7 +448,7 @@ div.dropdown h2{
 /* THE SIZE, ON THE RIGHT */
 .optFormat > h2 + h2 {
     margin-left: auto;
-    color: var(--muted);
+    color: var(--unsharp);
     margin-right: 0px;
 }
 
