@@ -24,6 +24,7 @@
     --accent: hsl(var(--hue) 60% 63%);
     --scroll-thumb: hsl(var(--hue) var(--sat) 25%);
     --scroll-thumb-hover: hsl(var(--hue) var(--sat) 26%);
+    --scroll-track: hsl(0 0% 6%);
 
     --selection: hsl(var(--hue) 31% 65%);
     --overlay-light: rgba(255, 255, 255, 0.075);

@@ -7,6 +7,8 @@
 
 html {
     background: var(--bg);
+    scrollbar-width: auto;
+    scrollbar-color: var(--placeholder) var(--scroll-track);
 }
 
 body {
