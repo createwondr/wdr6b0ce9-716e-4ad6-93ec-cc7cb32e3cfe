@@ -53,7 +53,9 @@ h2 {
     margin: auto;
 }
 
-.configScroll {
+/*chatgpt*/
+.configScroll,
+#scrollLayerStack {
     width: 264px;
     margin-left: 1em;
     overflow-x: hidden; 
@@ -89,7 +91,8 @@ h2 {
     max-height: calc(100% - 70px - 69px + 5px + .5em + 70px + 53px + 1em);
 }
 
-.configScrollLayers{
+/*chatgpt*/
+#scrollLayerStack {
     height: calc(100% - 60px - 12px);
     max-height: calc(100% - 60px - 12px);
 }
@@ -448,6 +451,7 @@ div.dropdown h2{
 /* THE SIZE, ON THE RIGHT */
 .optFormat > h2 + h2 {
     margin-left: auto;
+    /*chatgpt*/
     color: var(--unsharp);
     margin-right: 0px;
 }
@@ -997,12 +1001,18 @@ div.dropdown .pnlFormat > h2:only-child {
 }
 
 #breaklineDrag {
+    /*chatgpt*/
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
     width: 246px;
     height: 1px;
-    margin-top: auto;
+    /*chatgpt*/
+    margin-top: 0;
     margin-left: 1px;
     margin-right: auto;
-    display: none;
+    /*chatgpt*/
+    display: block;
 }
 
 .searchbox {
@@ -1694,6 +1704,7 @@ div.dropdown .pnlFormat > h2:only-child {
     box-sizing: border-box;
 }
 
+/*chatgpt*/
 .optSearchText {
     min-width: 0;
     flex: 1;

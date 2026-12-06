@@ -177,6 +177,7 @@ html {
 
 .footGrid {
     display: grid;
+    /*chatgpt*/
     grid-template-columns: minmax(0, 1fr) repeat(3, 15%) max-content;
     gap: 2rem;
     margin-bottom: 4rem;
@@ -201,6 +202,7 @@ html {
     gap: 0.75rem;
 }
 
+/*chatgpt*/
 @media (min-width: 1001px) {
     .footCol:last-child {
         align-items: flex-end;

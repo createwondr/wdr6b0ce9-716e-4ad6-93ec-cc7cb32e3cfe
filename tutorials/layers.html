@@ -4,15 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wondr - Layers</title>
-    <meta name="description" content="Select, rename, reorder, hide, lock, mask and delete the layers of your Wondr design from the Layers menu.">
+    <meta name="description" content="Select, group, rename, reorder, hide, lock, mask and delete the layers of your Wondr design from the Layers menu.">
     <link rel="canonical" href="https://createwondr.io/tutorials/layers">
     <meta name="theme-color" content="#191919">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Wondr">
     <meta property="og:title" content="Wondr - Layers">
-    <meta property="og:description" content="Select, rename, reorder, hide, lock, mask and delete the layers of your Wondr design from the Layers menu.">
+    <meta property="og:description" content="Select, group, rename, reorder, hide, lock, mask and delete the layers of your Wondr design from the Layers menu.">
     <meta property="og:url" content="https://createwondr.io/tutorials/layers">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Layers","description":"Select, rename, reorder, hide, lock, mask and delete the layers of your Wondr design from the Layers menu.","url":"https://createwondr.io/tutorials/layers","publisher":{"@type":"Organization","name":"Wondr","url":"https://createwondr.io"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://createwondr.io/"},{"@type":"ListItem","position":2,"name":"Tutorials","item":"https://createwondr.io/tutorials"},{"@type":"ListItem","position":3,"name":"Layers","item":"https://createwondr.io/tutorials/layers"}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Layers","description":"Select, group, rename, reorder, hide, lock, mask and delete the layers of your Wondr design from the Layers menu.","url":"https://createwondr.io/tutorials/layers","publisher":{"@type":"Organization","name":"Wondr","url":"https://createwondr.io"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://createwondr.io/"},{"@type":"ListItem","position":2,"name":"Tutorials","item":"https://createwondr.io/tutorials"},{"@type":"ListItem","position":3,"name":"Layers","item":"https://createwondr.io/tutorials/layers"}]}]}</script>
+    <!--chatgpt-->
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-square-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-square-16.png">
     <link rel="icon" type="image/jpeg" sizes="144x144" href="/favicon-square-144.jpg">
@@ -94,6 +95,12 @@
 <h2 id="select-layers">Select layers</h2>
 <ul><li>Click a row to select that layer and show its properties.</li><li><strong>Shift + click</strong> selects every row between the first one you clicked and this one.</li><li>To add or remove rows one at a time, or to select them all, see <a href="/tutorials/shortcuts">Keyboard shortcuts</a>.</li></ul>
 <p>This is the way to select pattern layers and locked layers, which you cannot click on the canvas.</p>
+<h2 id="group-layers">Group layers</h2>
+<ol><li>Select one or more layers on the canvas or in the Layers menu.</li><li>Press <strong>Ctrl + G</strong> (Mac: <strong>Cmd + G</strong>).</li></ol>
+<p>A new row, such as <strong>Group 1</strong>, appears in the Layers menu. Click that row to select its layers together. You can then move, resize or rotate them as one selection, or type values in the group&#x27;s <a href="/tutorials/basic-properties#group-properties">Basic properties</a>.</p>
+<p>The layers stay separate and editable. Click a layer inside the group to select just that layer. To select the whole group again, click its row in the Layers menu. <strong>Ctrl + click</strong> (Mac: <strong>Cmd + click</strong>) adds or removes a group from your selection, and <strong>Shift + click</strong> selects a range of rows.</p>
+<ul><li>Click the <strong>plus</strong> on a group row to show its layers, and the <strong>minus</strong> to collapse the list. This does not change your selection.</li><li>Double-click the group&#x27;s name to rename it, just as you would a layer.</li><li>The group&#x27;s <strong>eye</strong> shows or hides its layers together. Its <strong>lock</strong> locks or unlocks them together.</li><li>To add a layer to a group, drag its row onto the group row and release when the row is highlighted. This works whether the group is expanded or collapsed. You can also drop it between the layers of an expanded group.</li><li>To take a layer out of a group, drag its row above the group row or below its last layer. The layer keeps its position on the canvas.</li><li>Dragging above or below a collapsed group changes the stacking order without adding the layer to that group.</li></ul>
+<p>Grouping and changes to group membership can be undone and redone. Groups are kept when you save a Wondr file or resume an autosave.</p>
 <h2 id="rename-a-layer">Rename a layer</h2>
 <ol><li>Double-click the layer&#x27;s name.</li><li>Type a new name. Letters, numbers and spaces are allowed.</li><li>Press <strong>Enter</strong> or click away.</li></ol>
 <p>An empty name goes back to the old one.</p>
@@ -113,6 +120,7 @@
 <p>Blend modes are set in each layer&#x27;s properties, not in this menu. See <a href="/tutorials/basic-properties">Basic properties</a>.</p>
 <h2 id="delete-layers">Delete layers</h2>
 <p>Select one or more layers and use the delete <a href="/tutorials/shortcuts">keyboard shortcut</a>, or right-click a layer on the canvas and choose <strong>Delete</strong>. Undo brings it back.</p>
+<p>Selecting a group row and deleting removes the group and its layers. Undo brings them back together.</p>
                 </article>
                 <nav class="pager" aria-label="More topics">
                     <a class="pagerPrev" href="/tutorials/text"><small>&larr; Previous</small><span>Text</span></a><a class="pagerNext" href="/tutorials/save"><small>Next &rarr;</small><span>Save</span></a>
@@ -121,7 +129,7 @@
 
             <aside class="onPage" aria-label="On this page">
                 <p>On this page</p>
-                <nav id="docOnPage"><a href="#read-the-list">Read the list</a><a href="#select-layers">Select layers</a><a href="#rename-a-layer">Rename a layer</a><a href="#change-the-stacking-order">Change the stacking order</a><a href="#show-and-hide">Show and hide</a><a href="#lock">Lock</a><a href="#mask-an-image-into-a-shape">Mask an image into a shape</a><a href="#blend-modes">Blend modes</a><a href="#delete-layers">Delete layers</a></nav>
+                <nav id="docOnPage"><a href="#read-the-list">Read the list</a><a href="#select-layers">Select layers</a><a href="#group-layers">Group layers</a><a href="#rename-a-layer">Rename a layer</a><a href="#change-the-stacking-order">Change the stacking order</a><a href="#show-and-hide">Show and hide</a><a href="#lock">Lock</a><a href="#mask-an-image-into-a-shape">Mask an image into a shape</a><a href="#blend-modes">Blend modes</a><a href="#delete-layers">Delete layers</a></nav>
             </aside>
 
         </div>

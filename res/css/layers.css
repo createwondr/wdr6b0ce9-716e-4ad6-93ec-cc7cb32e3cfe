@@ -95,6 +95,8 @@
     flex-direction: column;
 }
 
+/*chatgpt*/
+#pnlBoxGroup,
 #pnlBoxVector {
 
     width: 100%;
@@ -427,7 +429,9 @@
     border-bottom: 1px solid var(--muted-track);
 }
 
-.txtRotationLayer {
+/*chatgpt*/
+.txtRotationLayer,
+.txtRotationGroup {
     width: 28px;
     height: 24px;
     outline: none;
@@ -445,15 +449,21 @@
     transition: .2s;
 }
 
-.txtRotationLayer:hover {
+/*chatgpt*/
+.txtRotationLayer:hover,
+.txtRotationGroup:hover {
     border-bottom: 1px solid var(--muted-track);
 }
 
-.txtRotationLayer:focus {
+/*chatgpt*/
+.txtRotationLayer:focus,
+.txtRotationGroup:focus {
     border-bottom: 1px solid var(--muted-track);
 }
 
-.txtOpacityLayer {
+/*chatgpt*/
+.txtOpacityLayer,
+.txtOpacityGroup {
     width: 28px;
     height: 24px;
     outline: none;
@@ -471,11 +481,15 @@
     transition: .2s;
 }
 
-.txtOpacityLayer:hover {
+/*chatgpt*/
+.txtOpacityLayer:hover,
+.txtOpacityGroup:hover {
     border-bottom: 1px solid var(--muted-track);
 }
 
-.txtOpacityLayer:focus {
+/*chatgpt*/
+.txtOpacityLayer:focus,
+.txtOpacityGroup:focus {
     border-bottom: 1px solid var(--muted-track);
 }
 
@@ -495,7 +509,9 @@
     margin-right: 6px;
 }
 
-.txtWidthLayer {
+/*chatgpt*/
+.txtWidthLayer,
+#pnlBoxGroup .pnlEntrySide input[type="text"] {
     width: 32px;
     height: 24px;
     outline: none;
@@ -513,11 +529,15 @@
     transition: .2s;
 }
 
-.txtWidthLayer:hover {
+/*chatgpt*/
+.txtWidthLayer:hover,
+#pnlBoxGroup .pnlEntrySide input[type="text"]:hover {
     border-bottom: 1px solid var(--muted-track);
 }
 
-.txtWidthLayer:focus {
+/*chatgpt*/
+.txtWidthLayer:focus,
+#pnlBoxGroup .pnlEntrySide input[type="text"]:focus {
     border-bottom: 1px solid var(--muted-track);
 }
 
@@ -599,7 +619,9 @@
     border-bottom: 1px solid var(--muted-track);
 }
 
-.chkFlipX {
+/*chatgpt*/
+.chkFlipX,
+.chkFlipXGroup {
     outline: none;
     width: 24px;
     max-width: 24px;
@@ -616,7 +638,9 @@
     transition: .2s;
 }
 
-.chkFlipY {
+/*chatgpt*/
+.chkFlipY,
+.chkFlipYGroup {
     outline: none;
     width: 24px;
     max-width: 24px;
@@ -1186,4 +1210,93 @@
 
 .btnImageLabel.swapping h2 {
     color: var(--muted-track);
+}
+
+/*chatgpt*/
+.pnlBoxGroupLayer {
+    width: min(246px, 100%);
+    margin-left: 1px;
+}
+
+.pnlBoxGroupLayer > .pnlTitleLayer {
+    align-items: center;
+    cursor: pointer;
+}
+
+.pnlBoxGroupLayer.groupFocused > .pnlTitleLayer {
+    background: var(--accent);
+}
+
+.pnlBoxGroupLayer .btnExpandCollapse {
+    width: 20px;
+    font-size: inherit;
+    position: relative;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+}
+
+.pnlBoxGroupLayer .btnExpandCollapse::before,
+.pnlBoxGroupLayer .btnExpandCollapse::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 12px;
+    height: 1.5px;
+    background: var(--sharp);
+    transform: translate(-50%, -50%);
+    transition: transform 0.2s;
+}
+
+.pnlBoxGroupLayer .btnExpandCollapse[aria-expanded="false"]::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.pnlBoxGroupLayer .txtHeader,
+.pnlBoxLayer .txtHeader {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pnlBoxGroupLayer > .pnlTitleLayer .btnLockUnlock svg [fill]:not([fill="none"]),
+.pnlBoxGroupLayer > .pnlTitleLayer .btnShowHide svg [fill]:not([fill="none"]) {
+    fill: var(--sharp);
+}
+
+.pnlBoxGroupLayer > .pnlTitleLayer .btnShowHide svg [stroke]:not([stroke="none"]) {
+    stroke: var(--sharp);
+}
+
+#scrollLayerStack {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.configScrollLayers {
+    display: contents;
+}
+
+.configScrollLayers > *, .pnlBoxGroupLayer {
+    flex-shrink: 0;
+}
+
+.configScrollLayers > [data-group-member] > .pnlTitleLayer,
+.pnlBoxGroupLayer[data-group-member] > .pnlTitleLayer {
+    padding-left: 0.5em;
+    box-sizing: border-box;
+}
+
+[data-group-collapsed] {
+    display: none !important;
+}
+
+
+.pnlBoxGroupLayer .txtHeader[data-readonly="false"] {
+    border: 1px solid var(--muted-blue-text);
+    padding-inline: 0.25em;
+    text-align: left;
 }

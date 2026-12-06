@@ -7,6 +7,7 @@
 
 html {
     background: var(--bg);
+    /*chatgpt: scrollbar width; colors later customized by sir*/
     scrollbar-width: auto;
     scrollbar-color: var(--placeholder) var(--scroll-track);
 }
