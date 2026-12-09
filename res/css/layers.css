@@ -1270,15 +1270,13 @@
     stroke: var(--sharp);
 }
 
-#scrollLayerStack {
+/*chatgpt block: the original Layers container owns scrolling and visual group order.*/
+.configScrollLayers {
     position: relative;
     display: flex;
     flex-direction: column;
 }
 
-.configScrollLayers {
-    display: contents;
-}
 
 .configScrollLayers > *, .pnlBoxGroupLayer {
     flex-shrink: 0;

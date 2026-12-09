@@ -89,7 +89,7 @@ function moveableSetMode(mode) {
 
     clearGestureCursor();
     createMoveable();
-    llOOllll();
+    llOOlllI();
 
     moveable.snappable = (lIlOOIOl == "true");
     moveable.snapThreshold = lIlOOIIO;
@@ -109,7 +109,7 @@ function rebuildMoveable() {
 
     createMoveable();
 
-    llOOllll();
+    llOOlllI();
 
     moveable.snappable = (lIlOOIOl == "true");
     moveable.snapThreshold = lIlOOIIO;
@@ -196,7 +196,7 @@ function clearGestureCursor() {
     //EYEDROPPER WHILE COLOR PICKING IS STILL LIVE
     //chatgpt
     if(cnvPin != null) {
-        cnvPin.style.cursor = typeof llOlOIIO != 'undefined' && llOlOIIO ? llIOllIl : '';
+        cnvPin.style.cursor = typeof llOlOIOl != 'undefined' && llOlOIOl ? llIOllII : '';
     }
 
     document.documentElement.classList.remove('is-gesturing');
@@ -261,14 +261,14 @@ function moveableTargets() {
     //[!] (let focusObj). updateMoveableRect() RUNS AT THE BOTTOM OF THIS FILE, SO ON THAT
     //[!] ONE PATH THE APP MAY NOT EXIST YET. A `let` IN THE TEMPORAL DEAD ZONE THROWS ON
     //[!] typeof AS WELL AS ON READ, WHICH IS WHY THIS IS A try, NOT A typeof CHECK.
-    try { if(llIOOIIl == null || typeof llIOllOl !== 'function') return []; }
+    try { if(llIOOIII == null || typeof llIOllOI !== 'function') return []; }
     catch { return []; }
 
     let targets = [];
 
-    for(let f = 0; f < llIOOIIl.length; f++) {
-        if(llIOOIIl[f] != null) {
-            let pin = llIOllOl(f);
+    for(let f = 0; f < llIOOIII.length; f++) {
+        if(llIOOIII[f] != null) {
+            let pin = llIOllOI(f);
 
             if(pin != null && pin.dataset.lock == "unlock") targets.push(pin);
         }

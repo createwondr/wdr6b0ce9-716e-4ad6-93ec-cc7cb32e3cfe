@@ -54,8 +54,7 @@ h2 {
 }
 
 /*chatgpt*/
-.configScroll,
-#scrollLayerStack {
+.configScroll {
     width: 264px;
     margin-left: 1em;
     overflow-x: hidden; 
@@ -92,7 +91,7 @@ h2 {
 }
 
 /*chatgpt*/
-#scrollLayerStack {
+.configScrollLayers {
     height: calc(100% - 60px - 12px);
     max-height: calc(100% - 60px - 12px);
 }
@@ -1944,4 +1943,64 @@ input[data-alpha] {
     height: 69px;
     min-height: 69px;
     background: var(--bg);
+}
+
+/*chatgpt block: keep populated layer-list spacing; center the empty illustration across the menu.*/
+.configScrollLayers {
+    position: relative;
+}
+
+.configScrollLayers:not(:has(.pnlBoxLayer)) {
+    width: 100%;
+    margin-left: 0;
+}
+
+.configScrollLayers > .contDoodleSVG {
+    position: absolute;
+    inset: 0;
+    display: none;
+    pointer-events: none;
+}
+
+.configScrollLayers:not(:has(.pnlBoxLayer)) > .contDoodleSVG {
+    display: block;
+}
+
+/*chatgpt block: circle size and mathematical centering.*/
+.configScrollLayers > .contDoodleSVG > .emptyLayersArt {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/*chatgpt block: circle size and mathematical centering.*/
+.configScrollLayers > .contDoodleSVG > .emptyLayersArt > h2 {
+    color: var(--muted-blue-text);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin: auto;
+    margin-top: 1rem;
+    text-align: center;
+    line-height: 1.2rem;
+}
+
+/*chatgpt block: preserve the current artwork scale and offset for the raster trial.*/
+.configScrollLayers > .contDoodleSVG > .emptyLayersArt > img {
+    display: block;
+    object-fit: contain;
+    flex: none;
+    width: 100%;
+    height: 100%;
+    margin-top: -2rem;
+    filter: saturate(95%) brightness(55%);
 }
