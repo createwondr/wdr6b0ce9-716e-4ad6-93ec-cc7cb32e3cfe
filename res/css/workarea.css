@@ -550,7 +550,7 @@
     overflow: hidden;
     outline: none;
     position: absolute;
-    z-index: 5;
+    z-index: 9999;
     filter: drop-shadow(0px 0px 2px rgba(0, 0, 0, 0.2));
     display: none;
     left: 100vw;
