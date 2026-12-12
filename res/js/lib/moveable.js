@@ -89,12 +89,12 @@ function moveableSetMode(mode) {
 
     clearGestureCursor();
     createMoveable();
-    llOOlllO();
+    llOOllIl();
 
-    moveable.snappable = (lIlOOIOI == "true");
-    moveable.snapThreshold = lIlOOIOl;
-    moveable.snapHorizontalThreshold = lIlOOIOl;
-    moveable.snapVerticalThreshold   = lIlOOIOl;
+    moveable.snappable = (lIlOOIOO == "true");
+    moveable.snapThreshold = lIlOOIOI;
+    moveable.snapHorizontalThreshold = lIlOOIOI;
+    moveable.snapVerticalThreshold   = lIlOOIOI;
 
     //A NEW INSTANCE STARTS WITH NO GUIDELINES. WITHOUT THIS THE CANVAS EDGES AND CENTRE DID NOT
     //SNAP UNTIL SOMETHING ELSE REFRESHED THEM (THE NEXT DRAG END, A ZOOM OR A WINDOW RESIZE)
@@ -109,12 +109,12 @@ function rebuildMoveable() {
 
     createMoveable();
 
-    llOOlllO();
+    llOOllIl();
 
-    moveable.snappable = (lIlOOIOI == "true");
-    moveable.snapThreshold = lIlOOIOl;
-    moveable.snapHorizontalThreshold = lIlOOIOl;
-    moveable.snapVerticalThreshold   = lIlOOIOl;
+    moveable.snappable = (lIlOOIOO == "true");
+    moveable.snapThreshold = lIlOOIOI;
+    moveable.snapHorizontalThreshold = lIlOOIOI;
+    moveable.snapVerticalThreshold   = lIlOOIOI;
 
     updateMoveableRect();
     moveableUpdateTargets();
@@ -196,7 +196,7 @@ function clearGestureCursor() {
     //EYEDROPPER WHILE COLOR PICKING IS STILL LIVE
     //chatgpt
     if(cnvPin != null) {
-        cnvPin.style.cursor = typeof llOlOIOI != 'undefined' && llOlOIOI ? llIOllIO : '';
+        cnvPin.style.cursor = typeof llOlOIOO != 'undefined' && llOlOIOO ? llIOllIO : '';
     }
 
     document.documentElement.classList.remove('is-gesturing');
@@ -261,13 +261,13 @@ function moveableTargets() {
     //[!] (let focusObj). updateMoveableRect() RUNS AT THE BOTTOM OF THIS FILE, SO ON THAT
     //[!] ONE PATH THE APP MAY NOT EXIST YET. A `let` IN THE TEMPORAL DEAD ZONE THROWS ON
     //[!] typeof AS WELL AS ON READ, WHICH IS WHY THIS IS A try, NOT A typeof CHECK.
-    try { if(llIOOIIO == null || typeof llIOllOO !== 'function') return []; }
+    try { if(llIOOIOl == null || typeof llIOllOO !== 'function') return []; }
     catch { return []; }
 
     let targets = [];
 
-    for(let f = 0; f < llIOOIIO.length; f++) {
-        if(llIOOIIO[f] != null) {
+    for(let f = 0; f < llIOOIOl.length; f++) {
+        if(llIOOIOl[f] != null) {
             let pin = llIOllOO(f);
 
             if(pin != null && pin.dataset.lock == "unlock") targets.push(pin);
