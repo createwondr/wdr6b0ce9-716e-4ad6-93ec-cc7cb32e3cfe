@@ -591,11 +591,13 @@
 
                                     <div class="pnlEntry">
                                         <h2>Output Width</h2>
-                                        <input type="text" data-unit="px" class="txtOutputWidth" value="1080" min="2" max="1080">
+                                        <!--chatgpt line-->
+                                        <input type="text" class="txtOutputWidth" value="1080" min="2" max="1080">
                                     </div>
                                     <div class="pnlEntry">
                                         <h2>Output Height</h2>
-                                        <input type="text" data-unit="px" class="txtOutputHeight" value="1080" min="2" max="1080">
+                                        <!--chatgpt line-->
+                                        <input type="text" class="txtOutputHeight" value="1080" min="2" max="1080">
                                     </div>
                                     <div class="pnlEntry">
                                         <div class="btnHeader" id="btnDownload">
@@ -641,7 +643,7 @@
                                 <div class="pnlEntry">
                                     <h2>Snap Sensitivity</h2>
                                     <input type="range" min="1" max="20" value="10" class="rngInput">
-                                    <input type="text" data-unit="plain" class="txtSnapSensitivity" value="5" min="1" max="20">
+                                    <input type="number" class="txtSnapSensitivity" value="5" min="1" max="20">
                                 </div>
 
                                 <div class="pnlEntry">
@@ -917,12 +919,14 @@
                                                 <div class="pnlEntry">
                                                     <h2>Width</h2>
                                                     
-                                                    <input type="text" data-unit="px" class="txtSizeWidth" value="1080" min="2" max="4096">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtSizeWidth" value="1080" min="2" max="4096">
                                                 </div>
                                                 <div class="pnlEntry" >
                                                     <h2>Height</h2>
                                                     
-                                                    <input type="text" data-unit="px" class="txtSizeHeight" value="1080" min="2" max="4096">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtSizeHeight" value="1080" min="2" max="4096">
                                                 </div>
                                                 <div class="pnlEntry">
                                                     <h2>Lock Aspect Ratio</h2>
@@ -991,28 +995,28 @@
                                             <div class="pnlEntry">
                                                 <h2>X-axis</h2>
                                                 <input type="range" value="0" min="-1" max="1" class="rngInput">
-                                                <input type="text" data-unit="plain" class="txtXPattern" value="0" min="-1" max="1">
+                                                <input type="number" class="txtXPattern" value="0" min="-1" max="1">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Y-axis</h2>
                                                 <input type="range" value="0" min="-1" max="1" class="rngInput">
-                                                <input type="text" data-unit="plain" class="txtYPattern" value="0" min="-1" max="1">
+                                                <input type="number" class="txtYPattern" value="0" min="-1" max="1">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Box Size</h2>
                                                 <input type="range" min="20" max="100" value="60" class="rngInput">
-                                                <input type="text" data-unit="plain" class="txtSizePattern" value="60" min="20" max="100">
+                                                <input type="number" class="txtSizePattern" value="60" min="20" max="100">
                                             </div>
                                             <div class="breaklinePanel"></div>
                                             <div class="pnlEntry">
                                                 <h2>Opacity</h2>
                                                 <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtOpacityPattern" value="100" min="0" max="100">
+                                                <input type="number" class="txtOpacityPattern" value="100" min="0" max="100">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Rotation</h2>
                                                 <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRotationPattern" value="0" min="0" max="359">
+                                                <input type="number" class="txtRotationPattern" value="0" min="0" max="359">
                                             </div>
                                         </div>
                                         <div class = "tabStyleBox">
@@ -1041,22 +1045,22 @@
                                             <div class="pnlEntry">
                                                 <h2>Width</h2>
                                                 <input type="range" min="1" max="10" value="2" class="rngInput">
-                                                <input type="text" data-unit="plain" class="txtStrokeWidthPattern" value="2" min="1" max="10">
+                                                <input type="number" class="txtStrokeWidthPattern" value="2" min="1" max="10">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Scaling</h2>
                                                 <input type="range" min="1" max="10" value="3" class="rngInput">
-                                                <input type="text" data-unit="plain" class="txtScalingPattern" value="3" min="1" max="10">
+                                                <input type="number" class="txtScalingPattern" value="3" min="1" max="10">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Spacing</h2>
                                                 <input type="range" value="0" min="0" max="5" class="rngInput">
-                                                <input type="text" data-unit="plain" class="txtSpacingPattern" value="0" min="0" max="5">
+                                                <input type="number" class="txtSpacingPattern" value="0" min="0" max="5">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Random Spin</h2>
                                                 <input type="range" value="0" min="0" max="90" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRandomSpinPattern" value="0" min="0" max="90">
+                                                <input type="number" class="txtRandomSpinPattern" value="0" min="0" max="90">
                                             </div>
                                             
                                         </div>
@@ -1181,21 +1185,25 @@
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>Width</h2>
-                                                    <input type="text" data-unit="px" class="txtWidthLayer" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtWidthLayer" value="0" min="1">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Height</h2>
-                                                    <input type="text" data-unit="px" class="txtHeightLayer" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtHeightLayer" value="0" min="1">
                                                 </div>
                                             </div>
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>X-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtXLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtXLayer" value="0" min="-9999">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Y-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtYLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtYLayer" value="0" min="-9999">
                                                 </div>
                                             </div>
                         
@@ -1215,13 +1223,13 @@
                                             <div class="pnlEntry">
                                                 <h2>Opacity</h2>
                                                 <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtOpacityLayer" value="100" min="0" max="100">
+                                                <input type="number" class="txtOpacityLayer" value="100" min="0" max="100">
                                             </div>
                         
                                             <div class="pnlEntry">
                                                 <h2>Rotation</h2>
                                                 <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRotationLayer" value="0" min="0" max="359">
+                                                <input type="number" class="txtRotationLayer" value="0" min="0" max="359">
                                             </div>
                                             
                                         </div>
@@ -1237,25 +1245,25 @@
                                             <div class="pnlEntry">
                                                 <h2>Blur</h2>
                                                 <input type="range" value="0" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtBlur" value="0" min="0" max="100">
+                                                <input type="number" class="txtBlur" value="0" min="0" max="100">
                                             </div>
                         
                                             <div class="pnlEntry">
                                                 <h2>Brightness</h2>
                                                 <input type="range" value="100" min="0" max="200" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtBrightness" value="100" min="0" max="200">
+                                                <input type="number" class="txtBrightness" value="100" min="0" max="200">
                                             </div>
                                             
                                             <div class="pnlEntry">
                                                 <h2>Contrast</h2>
                                                 <input type="range" value="100" min="0" max="200" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtContrast" value="100" min="0" max="200">
+                                                <input type="number" class="txtContrast" value="100" min="0" max="200">
                                             </div> 
                         
                                             <div class="pnlEntry">
                                                 <h2>Saturation</h2>
                                                 <input type="range" value="100" min="0" max="200" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtSaturation" value="100" min="0" max="200">
+                                                <input type="number" class="txtSaturation" value="100" min="0" max="200">
                                             </div>
                                         </div>
                         
@@ -1295,7 +1303,7 @@
                                                 <div class="pnlEntry">
                                                     <h2>Size</h2>
                                                     <input type="range" value="1" min="1" max="30" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtOutlineSize" value="10" min="1" max="30">
+                                                    <input type="number" class="txtOutlineSize" value="10" min="1" max="30">
                                                 </div> 
                                             
                                             </div>
@@ -1313,7 +1321,7 @@
                                                 <div class="pnlEntry">
                                                     <h2>Spread</h2>
                                                     <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtGlowSpread" value="100" min="0" max="100">
+                                                    <input type="number" class="txtGlowSpread" value="100" min="0" max="100">
                                                 </div> 
                                             </div>
                         
@@ -1329,19 +1337,19 @@
                                                 <div class="pnlEntry">
                                                     <h2>Distance</h2>
                                                     <input type="range" value="20" min="1" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtShadowSize" value="20" min="1" max="100">
+                                                    <input type="number" class="txtShadowSize" value="20" min="1" max="100">
                                                 </div> 
                         
                                                 <div class="pnlEntry">
                                                     <h2>Spread</h2>
                                                     <input type="range" value="0" min="0" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtShadowSpread" value="0" min="0" max="100">
+                                                    <input type="number" class="txtShadowSpread" value="0" min="0" max="100">
                                                 </div> 
                         
                                                 <div class="pnlEntry">
                                                     <h2>Rotation</h2>
                                                     <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                    <input type="text" data-unit="deg" class="txtShadowRotation" value="0" min="0" max="359">
+                                                    <input type="number" class="txtShadowRotation" value="0" min="0" max="359">
                                                 </div> 
                                             </div>
                         
@@ -1428,21 +1436,25 @@
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>Width</h2>
-                                                    <input type="text" data-unit="px" class="txtWidthLayer" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtWidthLayer" value="0" min="1">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Height</h2>
-                                                    <input type="text" data-unit="px" class="txtHeightLayer" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtHeightLayer" value="0" min="1">
                                                 </div>
                                             </div>
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>X-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtXLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtXLayer" value="0" min="-9999">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Y-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtYLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtYLayer" value="0" min="-9999">
                                                 </div>
                                             </div>
                         
@@ -1462,13 +1474,13 @@
                                             <div class="pnlEntry">
                                                 <h2>Opacity</h2>
                                                 <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtOpacityLayer" value="100" min="0" max="100">
+                                                <input type="number" class="txtOpacityLayer" value="100" min="0" max="100">
                                             </div>
                         
                                             <div class="pnlEntry">
                                                 <h2>Rotation</h2>
                                                 <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRotationLayer" value="0" min="0" max="359">
+                                                <input type="number" class="txtRotationLayer" value="0" min="0" max="359">
                                             </div>
                                             
                                         </div>
@@ -1477,7 +1489,7 @@
                                             <div class="pnlEntry">
                                                 <h2>Select a path</h2>
                                                 <input type="range" value="0" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="plain" class="txtSubLayer" value="0" min="0" max="100">
+                                                <input type="number" class="txtSubLayer" value="0" min="0" max="100">
                                             </div>
                         
                                             <div class = "tabVectorPreview">
@@ -1527,7 +1539,7 @@
                                                     <div class="pnlEntry" style="display: none;">
                                                         <h2>Width</h2>
                                                         <input type="range" value="4" min="0" max="999" class="rngInput">
-                                                        <input type="text" data-unit="px" class="txtVectorStrokeWidth" value="4" min="0" max = "999">
+                                                        <input type="number" class="txtVectorStrokeWidth" value="4" min="0" max = "999">
                                                     </div> 
       
                                                 </div>
@@ -1627,21 +1639,25 @@
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>Width</h2>
-                                                    <input type="text" data-unit="px" class="txtWidthLayer" min="1" value="0">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtWidthLayer" min="1" value="0">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Height</h2>
-                                                    <input type="text" data-unit="px" class="txtHeightLayer" min="1" value="0">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtHeightLayer" min="1" value="0">
                                                 </div>
                                             </div>
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>X-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtXLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtXLayer" value="0" min="-9999">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Y-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtYLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtYLayer" value="0" min="-9999">
                                                 </div>
                                             </div>
                         
@@ -1661,13 +1677,13 @@
                                             <div class="pnlEntry">
                                                 <h2>Opacity</h2>
                                                 <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtOpacityLayer" value="100" min="0" max="100">
+                                                <input type="number" class="txtOpacityLayer" value="100" min="0" max="100">
                                             </div>
                         
                                             <div class="pnlEntry">
                                                 <h2>Rotation</h2>
                                                 <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRotationLayer" value="0" min="0" max="359">
+                                                <input type="number" class="txtRotationLayer" value="0" min="0" max="359">
                                             </div>
                                             
                                         </div>
@@ -1706,22 +1722,22 @@
                                                     <div class="pnlEntryFold">
                                                         <div class="pnlEntrySide">
                                                             <h2>Width</h2>
-                                                            <input type="text" data-unit="px" class="txtElementStrokeWidth" value="20" min="0" max = "999">
+                                                            <input type="number" class="txtElementStrokeWidth" value="20" min="0" max = "999">
                                                         </div> 
                                                         <div class="pnlEntrySide">
                                                             <h2>Corner</h2>
-                                                            <input type="text" data-unit="px" class="txtElementCornerRadius" value="0" min="0" max = "999">
+                                                            <input type="number" class="txtElementCornerRadius" value="0" min="0" max = "999">
                                                         </div>
                                                     </div>
                                                     <div class="breaklinePanel"></div>
                                                     <div class="pnlEntryFold">
                                                         <div class="pnlEntrySide">
                                                             <h2>Dash</h2>
-                                                            <input type="text" data-unit="px" class="txtElementStrokeDash" min="0" value = "0">
+                                                            <input type="number" class="txtElementStrokeDash" min="0" value = "0">
                                                         </div>
                                                         <div class="pnlEntrySide">
                                                             <h2>Gap</h2>
-                                                            <input type="text" data-unit="px" class="txtElementStrokeGap" min="0" value = "0">
+                                                            <input type="number" class="txtElementStrokeGap" min="0" value = "0">
                                                         </div>
                                                     </div>
                                                     <div class="pnlEntryFold">
@@ -1783,7 +1799,7 @@
                                                 <div class="pnlEntry">
                                                     <h2>Spread</h2>
                                                     <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtGlowSpread" value="100" min="0" max="100">
+                                                    <input type="number" class="txtGlowSpread" value="100" min="0" max="100">
                                                 </div> 
                                             </div>
                         
@@ -1799,19 +1815,19 @@
                                                 <div class="pnlEntry">
                                                     <h2>Distance</h2>
                                                     <input type="range" value="20" min="1" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtShadowSize" value="20" min="1" max="100">
+                                                    <input type="number" class="txtShadowSize" value="20" min="1" max="100">
                                                 </div> 
                         
                                                 <div class="pnlEntry">
                                                     <h2>Spread</h2>
                                                     <input type="range" value="0" min="0" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtShadowSpread" value="0" min="0" max="100">
+                                                    <input type="number" class="txtShadowSpread" value="0" min="0" max="100">
                                                 </div> 
                         
                                                 <div class="pnlEntry">
                                                     <h2>Rotation</h2>
                                                     <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                    <input type="text" data-unit="deg" class="txtShadowRotation" value="0" min="0" max="359">
+                                                    <input type="number" class="txtShadowRotation" value="0" min="0" max="359">
                                                 </div> 
                                             </div>
                         
@@ -1898,21 +1914,25 @@
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>Width</h2>
-                                                    <input type="text" data-unit="px" class="txtWidthLayer" min="1" value="0">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtWidthLayer" min="1" value="0">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Height</h2>
-                                                    <input type="text" data-unit="px" class="txtHeightLayer" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtHeightLayer" value="0" min="1">
                                                 </div>
                                             </div>
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>X-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtXLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtXLayer" value="0" min="-9999">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Y-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtYLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtYLayer" value="0" min="-9999">
                                                 </div>
                                             </div>
                         
@@ -1932,13 +1952,13 @@
                                             <div class="pnlEntry">
                                                 <h2>Opacity</h2>
                                                 <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtOpacityLayer" value="100" min="0" max="100">
+                                                <input type="number" class="txtOpacityLayer" value="100" min="0" max="100">
                                             </div>
                         
                                             <div class="pnlEntry">
                                                 <h2>Rotation</h2>
                                                 <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRotationLayer" value="0" min="0" max="359">
+                                                <input type="number" class="txtRotationLayer" value="0" min="0" max="359">
                                             </div>
                                             
                                         </div>
@@ -2143,7 +2163,7 @@
                                                         
                                                         <div class="pnlEntrySide">
                                                             <h2>Width</h2>
-                                                            <input type="text" data-unit="px" class="txtLineStrokeWidth" value="10" min="0" max = "999">
+                                                            <input type="number" class="txtLineStrokeWidth" value="10" min="0" max = "999">
                                                         </div> 
             
                                                         <div class="pnlEntrySide">
@@ -2158,11 +2178,11 @@
                                                     <div class="pnlEntryFold">
                                                         <div class="pnlEntrySide">
                                                             <h2>Dash</h2>
-                                                            <input type="text" data-unit="px" class="txtLineStrokeDash" min="0" value = "0">
+                                                            <input type="number" class="txtLineStrokeDash" min="0" value = "0">
                                                         </div>
                                                         <div class="pnlEntrySide">
                                                             <h2>Gap</h2>
-                                                            <input type="text" data-unit="px" class="txtLineStrokeGap" min="0" value = "0">
+                                                            <input type="number" class="txtLineStrokeGap" min="0" value = "0">
                                                         </div>
                                                     </div>
                                                     <div class="pnlEntryFold">
@@ -2212,7 +2232,7 @@
                                                 <div class="pnlEntry">
                                                     <h2>Spread</h2>
                                                     <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtGlowSpread" value="100" min="0" max="100">
+                                                    <input type="number" class="txtGlowSpread" value="100" min="0" max="100">
                                                 </div> 
                                             </div>
                         
@@ -2228,19 +2248,19 @@
                                                 <div class="pnlEntry">
                                                     <h2>Distance</h2>
                                                     <input type="range" value="20" min="1" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtShadowSize" value="20" min="1" max="100">
+                                                    <input type="number" class="txtShadowSize" value="20" min="1" max="100">
                                                 </div> 
                         
                                                 <div class="pnlEntry">
                                                     <h2>Spread</h2>
                                                     <input type="range" value="0" min="0" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtShadowSpread" value="0" min="0" max="100">
+                                                    <input type="number" class="txtShadowSpread" value="0" min="0" max="100">
                                                 </div> 
                         
                                                 <div class="pnlEntry">
                                                     <h2>Rotation</h2>
                                                     <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                    <input type="text" data-unit="deg" class="txtShadowRotation" value="0" min="0" max="359">
+                                                    <input type="number" class="txtShadowRotation" value="0" min="0" max="359">
                                                 </div> 
                                             </div>
                         
@@ -2327,21 +2347,25 @@
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>Width</h2>
-                                                    <input type="text" data-unit="px" class="txtWidthLayer" min="1" value="0">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtWidthLayer" min="1" value="0">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Height</h2>
-                                                    <input type="text" data-unit="px" class="txtHeightLayer" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtHeightLayer" value="0" min="1">
                                                 </div>
                                             </div>
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>X-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtXLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtXLayer" value="0" min="-9999">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Y-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtYLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtYLayer" value="0" min="-9999">
                                                 </div>
                                             </div>
                         
@@ -2361,13 +2385,13 @@
                                             <div class="pnlEntry">
                                                 <h2>Opacity</h2>
                                                 <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtOpacityLayer" value="100" min="0" max="100">
+                                                <input type="number" class="txtOpacityLayer" value="100" min="0" max="100">
                                             </div>
                         
                                             <div class="pnlEntry">
                                                 <h2>Rotation</h2>
                                                 <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRotationLayer" value="0" min="0" max="359">
+                                                <input type="number" class="txtRotationLayer" value="0" min="0" max="359">
                                             </div>
                                             
                                         </div>
@@ -2407,7 +2431,8 @@
                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M3.00023 0H2.12034H2.00023V0.120117L-0.000976562 2.12132L0.70613 2.82843L2.00023 1.53433V12H3.00023V1.2941L4.53456 2.82843L5.24166 2.12132L3.12034 0L3.00023 0.120117V0ZM10.5473 12H9.00046L11.8169 4H13.6059L16.4262 12H14.8794L14.2166 10.0273H11.2089L10.5473 12ZM12.7426 5.64062L13.8254 8.86328H11.5993L12.6801 5.64062H12.7426ZM24 4H23V14.5858L21.5858 13.1716L20.8787 13.8787L23 16H24L26.1213 13.8787L25.4142 13.1716L24 14.5858V4Z" fill="var(--muted-blue-text)"/>
                                                     </svg>
                         
-                                                    <input type="text" data-unit="px" class="txtResizeText" min="1" value="48">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtResizeText" min="1" value="48">
                                                 </div>
                                                 <input type="text" class="txtTextColor" value="949EFF" data-alpha="1" data-gradient=""  spellcheck = "false" data-gramm="false" data-gramm_editor = "false" data-enable-grammarly = "false">
                                                 <div class="thumbPicker">
@@ -2428,7 +2453,8 @@
                                                     </svg>
                         
                                                 
-                                                    <input type="text" data-unit="px" class="txtLetterSpacing" min="0" value="0">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtLetterSpacing" min="0" value="0">
                                                 </div>
                                                 <div class="pnlEntrySide">
                         
@@ -2568,7 +2594,7 @@
                                                 <div class="pnlEntry">
                                                     <h2>Width</h2>
                                                     <input type="range" value="10" min="1" max="30" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtOutlineSize" value="10" min="1" max="30">
+                                                    <input type="number" class="txtOutlineSize" value="10" min="1" max="30">
                                                 </div> 
                                             
                                             </div>
@@ -2586,7 +2612,7 @@
                                                 <div class="pnlEntry">
                                                     <h2>Spread</h2>
                                                     <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtGlowSpread" value="10" min="0" max="100">
+                                                    <input type="number" class="txtGlowSpread" value="10" min="0" max="100">
                                                 </div> 
                                             </div>
                         
@@ -2602,19 +2628,19 @@
                                                 <div class="pnlEntry">
                                                     <h2>Distance</h2>
                                                     <input type="range" value="20" min="1" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtShadowSize" value="20" min="1" max="100">
+                                                    <input type="number" class="txtShadowSize" value="20" min="1" max="100">
                                                 </div> 
                         
                                                 <div class="pnlEntry">
                                                     <h2>Spread</h2>
                                                     <input type="range" value="0" min="0" max="100" class="rngInput">
-                                                    <input type="text" data-unit="px" class="txtShadowSpread" value="0" min="0" max="100">
+                                                    <input type="number" class="txtShadowSpread" value="0" min="0" max="100">
                                                 </div> 
                         
                                                 <div class="pnlEntry">
                                                     <h2>Rotation</h2>
                                                     <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                    <input type="text" data-unit="deg" class="txtShadowRotation" value="0" min="0" max="359">
+                                                    <input type="number" class="txtShadowRotation" value="0" min="0" max="359">
                                                 </div> 
                                             </div>
                         
@@ -2702,21 +2728,25 @@
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>Width</h2>
-                                                    <input type="text" data-unit="px" class="txtWidthLayer" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtWidthLayer" value="0" min="1">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Height</h2>
-                                                    <input type="text" data-unit="px" class="txtHeightLayer" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtHeightLayer" value="0" min="1">
                                                 </div>
                                             </div>
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>X-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtXLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtXLayer" value="0" min="-9999">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Y-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtYLayer" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtYLayer" value="0" min="-9999">
                                                 </div>
                                             </div>
                         
@@ -2736,13 +2766,13 @@
                                             <div class="pnlEntry">
                                                 <h2>Opacity</h2>
                                                 <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtOpacityLayer" value="100" min="0" max="100">
+                                                <input type="number" class="txtOpacityLayer" value="100" min="0" max="100">
                                             </div>
                         
                                             <div class="pnlEntry">
                                                 <h2>Rotation</h2>
                                                 <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRotationLayer" value="0" min="0" max="359">
+                                                <input type="number" class="txtRotationLayer" value="0" min="0" max="359">
                                             </div>
                                             
                                         </div>
@@ -2758,17 +2788,17 @@
                                             <div class="pnlEntry">
                                                 <h2>X Rotation</h2>
                                                 <input type="range" value="0" min="-180" max="180" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtXRotation" value="0" min="-180" max="180">
+                                                <input type="number" class="txtXRotation" value="0" min="-180" max="180">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Y Rotation</h2>
                                                 <input type="range" value="0" min="-180" max="180" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtYRotation" value="0" min="-180" max="180">
+                                                <input type="number" class="txtYRotation" value="0" min="-180" max="180">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Z Rotation</h2>
                                                 <input type="range" value="0" min="-180" max="180" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtZRotation" value="0" min="-180" max="180">
+                                                <input type="number" class="txtZRotation" value="0" min="-180" max="180">
                                             </div>
                                         </div>
 
@@ -2800,25 +2830,25 @@
                                                 <div class="pnlEntry">
                                                     <h2>X Offset</h2>
                                                     <input type="range" value="0" min="-200" max="200" class="rngInput">
-                                                    <input type="text" data-unit="plain" class="txtMockupXOffset" value="0" min="-100" max="100">
+                                                    <input type="number" class="txtMockupXOffset" value="0" min="-100" max="100">
                                                 </div>
 
                                                 <div class="pnlEntry">
                                                     <h2>Y Offset</h2>
                                                     <input type="range" value="0" min="-200" max="200" class="rngInput">
-                                                    <input type="text" data-unit="plain" class="txtMockupYOffset" value="0" min="-200" max="200">
+                                                    <input type="number" class="txtMockupYOffset" value="0" min="-200" max="200">
                                                 </div>
 
                                                 <div class="pnlEntry">
                                                     <h2>Scale</h2>
                                                     <input type="range" value="100" min="1" max="200" class="rngInput">
-                                                    <input type="text" data-unit="plain" class="txtMockupScale" value="100" min="1" max="200">
+                                                    <input type="number" class="txtMockupScale" value="100" min="1" max="200">
                                                 </div>
 
                                                 <div class="pnlEntry">
                                                     <h2>Brightness</h2>
                                                     <input type="range" value="100" min="0" max="200" class="rngInput">
-                                                    <input type="text" data-unit="plain" class="txtMockupBrightness" value="100" min="0" max="200">
+                                                    <input type="number" class="txtMockupBrightness" value="100" min="0" max="200">
                                                 </div>
                                                 <div class="divCoverDisabler"></div>
                                             </div>
@@ -2898,17 +2928,17 @@
                                             <div class="pnlEntry">
                                                 <h2>Background Blur</h2>
                                                 <input type="range" value="0" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtEnvBlur" value="0" min="0" max="100">
+                                                <input type="number" class="txtEnvBlur" value="0" min="0" max="100">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Background Rotation</h2>
                                                 <input type="range" value="0" min="-180" max="180" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtEnvRotation" value="0" min="-180" max="180">
+                                                <input type="number" class="txtEnvRotation" value="0" min="-180" max="180">
                                             </div>
                                             <div class="pnlEntry">
                                                 <h2>Background Exposure</h2>
                                                 <input type="range" value="100" min="0" max="200" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtEnvExposure" value="100" min="0" max="200">
+                                                <input type="number" class="txtEnvExposure" value="100" min="0" max="200">
                                             </div>
             
                                         </div>
@@ -3033,21 +3063,25 @@
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>Width</h2>
-                                                    <input type="text" data-unit="px" class="txtWidthGroup" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtWidthGroup" value="0" min="1">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Height</h2>
-                                                    <input type="text" data-unit="px" class="txtHeightGroup" value="0" min="1">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtHeightGroup" value="0" min="1">
                                                 </div>
                                             </div>
                                             <div class="pnlEntryFold">
                                                 <div class="pnlEntrySide">
                                                     <h2>X-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtXGroup" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtXGroup" value="0" min="-9999">
                                                 </div>
                                                 <div class="pnlEntrySide">
                                                     <h2>Y-axis</h2>
-                                                    <input type="text" data-unit="px" class="txtYGroup" value="0" min="-9999">
+                                                    <!--chatgpt line-->
+                                                    <input type="text" class="txtYGroup" value="0" min="-9999">
                                                 </div>
                                             </div>
 
@@ -3067,13 +3101,13 @@
                                             <div class="pnlEntry">
                                                 <h2>Opacity</h2>
                                                 <input type="range" value="100" min="0" max="100" class="rngInput">
-                                                <input type="text" data-unit="%" class="txtOpacityGroup" value="100" min="0" max="100">
+                                                <input type="number" class="txtOpacityGroup" value="100" min="0" max="100">
                                             </div>
 
                                             <div class="pnlEntry">
                                                 <h2>Rotation</h2>
                                                 <input type="range" value="0" min="0" max="359" class="rngInput">
-                                                <input type="text" data-unit="deg" class="txtRotationGroup" value="0" min="0" max="359">
+                                                <input type="number" class="txtRotationGroup" value="0" min="0" max="359">
                                             </div>
 
                                         </div>
