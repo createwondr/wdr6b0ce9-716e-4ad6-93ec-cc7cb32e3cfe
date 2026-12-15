@@ -1809,8 +1809,8 @@ div.dropdown .pnlFormat > h2:only-child {
 
 input[data-alpha] {
     width: 48px;
-    padding-left: 6px;
-    padding-right: 6px;
+    padding-left: 4px;
+    padding-right: 4px;
 }
 
 #pnlRenewBanner {

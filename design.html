@@ -839,9 +839,6 @@
                                 <div class="pnlTitle">
                                     <h2>Canvas Properties</h2>
                                 </div>
-                                <!--
-                                <div class="breaklineHeader"></div> 
-                                -->
                                 <div class="contentBox">
                                     <div class="tabSliderBox1">
                                         <div class = "tabBasicBox">
@@ -916,21 +913,24 @@
                                                         <div class="thumbColor"></div>
                                                     </div>
                                                 </div>
-                                                <div class="pnlEntry">
-                                                    <h2>Width</h2>
-                                                    
-                                                    <!--chatgpt line-->
-                                                    <input type="text" class="txtSizeWidth" value="1080" min="2" max="4096">
-                                                </div>
-                                                <div class="pnlEntry" >
-                                                    <h2>Height</h2>
-                                                    
-                                                    <!--chatgpt line-->
-                                                    <input type="text" class="txtSizeHeight" value="1080" min="2" max="4096">
-                                                </div>
-                                                <div class="pnlEntry">
-                                                    <h2>Lock Aspect Ratio</h2>
-                                                    <div class="chkLockAspectRatio" data-value="false"><div class="chkSwitch"></div></div>
+                                                <div class="pnlEntryFold">
+                                                    <div class="pnlEntrySide">
+                                                        <h2>Width</h2>
+                                                        <!--chatgpt line-->
+                                                        <input type="text" class="txtSizeWidth" value="1080" min="2" max="4096">
+                                                    </div>
+                                                    <div class="pnlEntrySide">
+                                                        <h2>Height</h2>
+                                                        <!--chatgpt line-->
+                                                        <input type="text" class="txtSizeHeight" value="1080" min="2" max="4096">
+                                                    </div>
+                                                </div> 
+                                                
+                                                <div class="pnlEntryFold">
+                                                    <div class="pnlEntrySide">
+                                                        <h2>Lock</h2>
+                                                        <div class="chkLockAspectRatio" data-value="false"><div class="chkSwitch"></div></div>
+                                                    </div>
                                                 </div>
                                             </div>
                                                     
@@ -3636,9 +3636,8 @@
     </div>
     
     <script defer src="res/js/lib/moveable.js"></script>
-    <script defer src="res/js/lib/snapDOM.js"></script>
-    <script defer src="res/js/lib/domToImage.js"></script>
-    <script defer src="res/js/lib/domToPDF.js"></script>
+    <!--chatgpt line-->
+    <script defer src="res/js/lib/wondrSnap.js"></script>
     <script defer src="res/js/lib/babylon8Max.js"></script>
     <script defer src="res/js/lib/babylonLoader.js"></script>
     <script defer src="res/js/lib/domPurify.js"></script>
