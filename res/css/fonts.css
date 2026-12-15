@@ -170,6 +170,11 @@
     display: flex;
 }
 
+/*chatgpt block*/
+.wrapFonts:has(> .fillerAnts) {
+    pointer-events: none;
+}
+
 .wrapFonts h2 {
     color: var(--muted-blue-text);
     margin: auto;
