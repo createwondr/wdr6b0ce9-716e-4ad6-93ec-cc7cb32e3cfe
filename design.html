@@ -74,6 +74,40 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap" rel="stylesheet" crossorigin>
 
+    <!--chatgpt block-->
+    <script>
+        document.addEventListener('load', e => {
+            if(e.target instanceof HTMLScriptElement) e.target.dataset.loaded = "true";
+        }, true);
+
+        document.addEventListener('error', e => {
+            if(e.target instanceof HTMLScriptElement) e.target.dataset.loaded = "false";
+        }, true);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            let scripts = document.querySelectorAll('script[src]');
+
+            for(let a = 0; a < scripts.length; a++) {
+                if(scripts[a].dataset.loaded != "true") {
+                    let ctrRetry = Number(sessionStorage.getItem('scriptRetry'));
+
+                    if(ctrRetry < 2) {
+                        sessionStorage.setItem('scriptRetry', ctrRetry + 1);
+                        location.reload();
+                    }
+                    else {
+                        sessionStorage.removeItem('scriptRetry');
+                        document.body.insertAdjacentHTML('afterbegin',
+                            '<p role="alert" style="position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#191919;color:white">Unable to load Wondr. Please refresh the page.</p>');
+                    }
+                    return;
+                }
+            }
+
+            sessionStorage.removeItem('scriptRetry');
+            document.documentElement.dataset.scriptsReady = "true";
+        });
+    </script>
     <script defer src="res/js/lib/supabase.js"></script>
     <!--chatgpt-->
     <script src="res/js/sec/router.js"></script>
