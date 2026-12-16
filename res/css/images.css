@@ -1,3 +1,5 @@
+/*chatgpt line*/
+.txtFillBlur,
 .txtBlur {
     width: 28px;
     height: 24px;
@@ -16,10 +18,14 @@
     transition: .2s;
 }
 
+/*chatgpt line*/
+.txtFillBlur:hover,
 .txtBlur:hover {
     border-bottom: 1px solid var(--muted-track);
 }
 
+/*chatgpt line*/
+.txtFillBlur:focus,
 .txtBlur:focus {
     border-bottom: 1px solid var(--muted-track);
 }
