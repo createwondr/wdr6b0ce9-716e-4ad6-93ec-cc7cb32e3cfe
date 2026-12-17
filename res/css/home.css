@@ -228,8 +228,6 @@ a {
     display: block;
     width: 100%;
     height: 100%;
-    /* chatgpt line */
-    transform: scale(1.01);
 }
 
 .browserLoading {
