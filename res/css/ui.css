@@ -130,7 +130,8 @@ h2 {
 
 #bodyUI {
     width: 100%;
-    height: 100%;
+    /*chatgpt line*/
+    height: calc(100dvh - 2em);
     display: flex;
     background-color: transparent;
 }
@@ -828,7 +829,9 @@ div.dropdown .pnlFormat > h2:only-child {
     width: 300px;
     min-width: 300px;
     left: calc(100vw - 300px);
-    height: 100vh;
+    /*chatgpt block*/
+    height: calc(100dvh - 2em);
+    overflow-y: auto;
     z-index: 2;
     display: flex;
     flex-direction: column;
@@ -840,7 +843,8 @@ div.dropdown .pnlFormat > h2:only-child {
 #bodyProperties {
     width: 300px;
     min-width: 300px;
-    height: calc(100vh - 2em - 374px);
+    /*chatgpt line*/
+    height: calc(100dvh - 2em - 374px);
     height: 512px;
     margin: auto;
     margin-top: 0px;
@@ -1153,19 +1157,23 @@ div.dropdown .pnlFormat > h2:only-child {
 #toolmenu {
     width: 280px;
     min-width: 280px;
-    height: 100vh;
+    /*chatgpt line*/
+    height: calc(100dvh - 2em);
     background: var(--bg);
     transform: translateX(-350px);
     z-index: 1;
     transition: .3s;
+    /*chatgpt line*/
+    transition-property: transform, visibility, box-shadow;
     visibility: hidden;
     overflow: hidden;
     box-shadow: 1px 5px 5px 5px rgba(0,0,0,.2);
 }
 
 .menu {
-    height: calc(100vh - 46px);
-    max-height: calc(100vh - 46px);
+    /*chatgpt block*/
+    height: calc(100dvh - 45px);
+    max-height: calc(100dvh - 45px);
 }
 
 #menuWondr {
@@ -1255,7 +1263,8 @@ div.dropdown .pnlFormat > h2:only-child {
 #toolbox {
     z-index: 2;
     width: 70px;
-    height: calc(100vh - 2em);
+    /*chatgpt line*/
+    height: calc(100dvh - 2em);
     background: var(--dark1);
     background: var(--bg);
     display: flex;
@@ -1491,7 +1500,8 @@ div.dropdown .pnlFormat > h2:only-child {
 .wrapThumbScroller {
     width: 100%;
     height: auto;
-    max-height: calc(100vh - 33px - 71px - 69px - 60px);
+    /*chatgpt line*/
+    max-height: calc(100dvh - 33px - 71px - 69px - 60px);
     display: flex;
     overflow-y: auto;
     scrollbar-width: thin;
@@ -1753,7 +1763,8 @@ div.dropdown .pnlFormat > h2:only-child {
     position: absolute;
     display: flex;
     left: 100vw;
-    top: 100vh;
+    /*chatgpt line*/
+    top: 100dvh;
     background: transparent;
 }
 

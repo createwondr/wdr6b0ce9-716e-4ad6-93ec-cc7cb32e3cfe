@@ -1,13 +1,21 @@
+/*chatgpt block*/
+#blurWrapper {
+    position: relative;
+    overflow: clip;
+}
+
 #mainBox {
 
     width: 100vw;
-    height: 100vh;
+    /*chatgpt line*/
+    height: 100dvh;
     position: relative;
 }
 
 #workArea {
     width: calc(100vw - 650px);
-    height: calc(100vh - 33px);
+    /*chatgpt line*/
+    height: calc(100dvh - 2em);
 }
 
 #canvasBorder {

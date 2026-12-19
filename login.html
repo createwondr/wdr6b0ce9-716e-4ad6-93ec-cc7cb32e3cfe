@@ -56,13 +56,20 @@
                     <svg width="36" height="20" viewBox="0 0 36 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         
                         <style>
+                            /*chatgpt block*/
+                            @property --wondrLogoOffset {
+                                syntax: "&lt;length&gt;";
+                                inherits: false;
+                                initial-value: 0px;
+                            }
+
+                            g[mask="url(#wondrLogoMask)"] > g {
+                                transform: translate(var(--wondrLogoOffset), var(--wondrLogoOffset));
+                            }
+
                             @keyframes anim {
-                            from {
-                                transform: translate(0px, 0px);
-                                }
-                                to {
-                                transform: translate(-36px, -36px);
-                                }
+                                from { --wondrLogoOffset: 0px; }
+                                to { --wondrLogoOffset: -36px; }
                             }
                         </style>
 
