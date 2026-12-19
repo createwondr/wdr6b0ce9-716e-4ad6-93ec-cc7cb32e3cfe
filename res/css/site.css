@@ -301,7 +301,8 @@ html {
 @media (max-width: 860px) {
 
     .footGrid {
-        grid-template-columns: 1fr 1fr;
+        /*chatgpt line*/
+        grid-template-columns: 1fr max-content;
     }
 }
 
