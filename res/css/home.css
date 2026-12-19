@@ -543,7 +543,8 @@ a {
     }
 
     .plans {
-        grid-template-columns: 1fr;
+        /*chatgpt line*/
+        grid-template-columns: minmax(0px, 360px);
     }
 
     .plan {

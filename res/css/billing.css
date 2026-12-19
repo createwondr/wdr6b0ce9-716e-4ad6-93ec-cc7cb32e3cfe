@@ -650,7 +650,9 @@ main {
 
     #offer {
         margin-top: 4em;
-        grid-template-columns: minmax(0px, 1fr);
+        /*chatgpt block*/
+        grid-template-columns: minmax(0px, 360px);
+        justify-content: center;
         grid-template-rows: none;
         row-gap: 2em;
     }
