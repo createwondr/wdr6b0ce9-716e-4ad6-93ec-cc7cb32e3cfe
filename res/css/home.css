@@ -553,7 +553,8 @@ a {
     }
 
     .plans {
-        row-gap: 1em;
+        /*chatgpt line*/
+        row-gap: 2em;
         margin-top: 4em;
     }
 
