@@ -80,6 +80,11 @@
     display: none !important;
 }
 
+/*chatgpt block*/
+#cnvPin[data-mode="line"] .moveable-line.moveable-direction {
+    pointer-events: none;
+}
+
 #cnvPin[data-mode="line"] .moveable-around-control[data-direction="w"],
 #cnvPin[data-mode="line"] .moveable-around-control[data-direction="e"] {
     display: block !important;
